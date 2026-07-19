@@ -1,0 +1,55 @@
+.Singapore-banner {
+  width: 100%;
+  height: 320px;
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1J4fGpsagdeWshlFKf83wNjrOWRY08IWOCtH6rVWxWg-EQsUQpbvK6aOB&s=10"); /* change image path */
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  padding: 30px;
+}
+
+/* Dark overlay (optional but recommended) */
+.Singapore-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.Singapore-title {
+  position: relative;
+  color: #fff;
+  font-size: 64px;
+  font-weight: 800;
+  margin: 0;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .Singapore-banner {
+    height: 220px;
+    padding: 20px;
+  }
+
+  .Singapore-title {
+    font-size: 36px;
+  }
+}
+
+/* Map */
+
+.map-container {
+  width: 100%;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Optional: make map taller on desktop */
+@media (min-width: 768px) {
+  .map-container iframe {
+    height: 350px;
+  }
+}

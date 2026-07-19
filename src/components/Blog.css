@@ -1,0 +1,115 @@
+.Blog-banner {
+  width: 100%;
+  height: 320px;
+  background-image: url("https://travelindiatourism.com/wp-content/uploads/2023/10/Bali-indonesia-8.jpg"); /* change image path */
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  padding: 30px;
+}
+
+/* Dark overlay (optional but recommended) */
+.Blog-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.Blog-title {
+  position: relative;
+  color: #fff;
+  font-size: 64px;
+  font-weight: 800;
+  margin: 0;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .Blog-banner {
+    height: 220px;
+    padding: 20px;
+  }
+
+  .Blog-title {
+    font-size: 36px;
+  }
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+.blog-section {
+  background: #f5f5f5;
+  padding: 60px 20px;
+}
+
+.blog-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.blog-card {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.blog-img {
+  background: #e2e2e2;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.blog-img span {
+  font-size: 32px;
+  color: #9a9a9a;
+  font-weight: 600;
+}
+
+.blog-content {
+  padding: 25px;
+}
+
+.meta {
+  font-size: 12px;
+  color: #7b9aa0;
+  margin-bottom: 12px;
+}
+
+.blog-content h3 {
+  font-size: 18px;
+  line-height: 1.4;
+  margin-bottom: 15px;
+  color: #0b2c3d;
+}
+
+.desc {
+  font-size: 14px;
+  color: #7a7a7a;
+  line-height: 1.6;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .blog-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .blog-container {
+    grid-template-columns: 1fr;
+  }
+}

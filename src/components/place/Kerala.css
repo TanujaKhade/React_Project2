@@ -1,0 +1,44 @@
+.Kerala-banner {
+  width: 100%;
+  height: 320px;
+  background-image: url("https://t4.ftcdn.net/jpg/00/86/93/13/360_F_86931350_yys0clXOBmAZLq2cKQwoy0cG9aS3qCDf.jpg"); /* change image path */
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  padding: 30px;
+}
+
+/* Dark overlay (optional but recommended) */
+.Kerala-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.Kerala-title {
+  position: relative;
+  color: #fff;
+  font-size: 64px;
+  font-weight: 800;
+  margin: 0;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .Kerala-banner {
+    height: 220px;
+    padding: 20px;
+  }
+
+  .Kerala-title {
+    font-size: 36px;
+  }
+
+
+  
+}
+
+

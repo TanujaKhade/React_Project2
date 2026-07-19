@@ -1,0 +1,55 @@
+.Srilanka-banner {
+  width: 100%;
+  height: 320px;
+  background-image: url("https://www.flamingotravels.co.in/_next/image?url=https%3A%2F%2Fimgcdn.flamingotravels.co.in%2FImages%2FCountry%2Fsri-lanka-history-culture.jpg&w=1080&q=75"); /* change image path */
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  padding: 30px;
+}
+
+/* Dark overlay (optional but recommended) */
+.Srilanka-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.Srilanka-title {
+  position: relative;
+  color: #fff;
+  font-size: 64px;
+  font-weight: 800;
+  margin: 0;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .Srilanka-banner {
+    height: 220px;
+    padding: 20px;
+  }
+
+  .Srilanka-title {
+    font-size: 36px;
+  }
+}
+
+/* Map */
+
+.map-container {
+  width: 100%;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Optional: make map taller on desktop */
+@media (min-width: 768px) {
+  .map-container iframe {
+    height: 350px;
+  }
+}

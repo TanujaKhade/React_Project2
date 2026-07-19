@@ -1,0 +1,81 @@
+.World-banner {
+  width: 100%;
+  height: 320px;
+  background-image: url("https://img.freepik.com/premium-photo/painting-world-with-statue-liberty-statue-liberty_1257353-506.jpg?semt=ais_hybrid&w=740&q=80");/* change image path */
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  padding: 30px;
+}
+
+/* Dark overlay (optional but recommended) */
+.World-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.World-title {
+  position: relative;
+  color: #fff;
+  font-size: 64px;
+  font-weight: 800;
+  margin: 0;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .World-banner {
+    height: 220px;
+    padding: 20px;
+  }
+
+  .World-title {
+    font-size: 36px;
+  }
+}
+
+/* 8888 */
+
+
+
+.review-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  max-width: 600px;
+  margin: auto;
+}
+
+.review-header {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.profile-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.google-stars {
+  color: #fbbc04;
+  font-size: 14px;
+}
+
+.review-text {
+  font-size: 14px;
+  color: #444;
+}
+
+.read-more {
+  color: #1a73e8;
+  cursor: pointer;
+  font-weight: 500;
+}

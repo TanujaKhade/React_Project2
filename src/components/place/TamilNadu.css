@@ -1,0 +1,217 @@
+.TamilNadu-banner {
+  width: 100%;
+  height: 320px;
+  background-image: url("https://t4.ftcdn.net/jpg/00/86/93/13/360_F_86931350_yys0clXOBmAZLq2cKQwoy0cG9aS3qCDf.jpg"); /* change image path */
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  padding: 30px;
+}
+
+/* Dark overlay (optional but recommended) */
+.TamilNadu-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.TamilNadu-title {
+  position: relative;
+  color: #fff;
+  font-size: 64px;
+  font-weight: 800;
+  margin: 0;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .TamilNadu-banner {
+    height: 220px;
+    padding: 20px;
+  }
+
+  .TamilNadu-title {
+    font-size: 36px;
+  }
+
+
+  
+}
+* {
+  box-sizing: border-box;
+}
+
+.gallery-wrapper {
+  position: relative;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+.gallery img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.side-img {
+  opacity: 0.7;
+}
+
+.main-img {
+  height: 480px;
+}
+
+/* Navigation buttons */
+.nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: white;
+  border: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-size: 26px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  z-index: 10;
+}
+
+.nav.left {
+  left: 10px;
+}
+
+.nav.right {
+  right: 10px;
+}
+
+/* Counter */
+.counter {
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0,0,0,0.6);
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+/* All photos button */
+.all-photos {
+  position: absolute;
+  bottom: 25px;
+  right: 25px;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  border: 1px solid #fff;
+  padding: 8px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .side-img {
+    display: none;
+  }
+
+  .main-img {
+    height: 300px;
+  }
+}
+
+
+/*  */
+
+.booking-box {
+  background: #fff;
+  border-radius: 16px;
+  padding: 25px;
+  position: sticky;
+  top: 20px;
+}
+
+.tour-list li {
+  margin-bottom: 8px;
+  color: #444;
+}
+
+.itinerary-title {
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.itinerary-card {
+  border: 1px solid #e5e5e5;
+  border-radius: 16px;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+.itinerary-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 20px;
+  cursor: pointer;
+}
+
+.day-badge {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 6px 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.day-text {
+  flex: 1;
+  font-weight: 600;
+}
+
+.icon {
+  width: 36px;
+  height: 36px;
+  border: 1px solid #333;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.itinerary-body {
+  padding: 15px 20px 20px;
+  color: #555;
+  border-top: 1px solid #eee;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .itinerary-header {
+    flex-wrap: wrap;
+  }
+
+  .icon {
+    margin-left: auto;
+  }
+}
+

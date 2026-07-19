@@ -1,0 +1,124 @@
+.visa-banner {
+  width: 100%;
+  height: 320px;
+  background-image: url("https://img.freepik.com/free-photo/american-visa-document_1101-820.jpg"); /* change image path */
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  padding: 30px;
+}
+
+/* Dark overlay (optional but recommended) */
+.visa-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.visa-title {
+  position: relative;
+  color: #fff;
+  font-size: 64px;
+  font-weight: 800;
+  margin: 0;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .visa-banner {
+    height: 220px;
+    padding: 20px;
+  }
+
+  .visa-title {
+    font-size: 36px;
+  }
+}
+
+
+/* 
+
+
+*/
+.visa-section {
+  background: #f5f7fb;
+  padding: 70px 0;
+}
+
+.visa-title {
+  font-size: 34px;
+  font-weight: 700;
+  color: #0d6efd;
+  margin-bottom: 18px;
+}
+
+.visa-text {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555;
+}
+
+/* CONTACT CONTAINER */
+.contact-container {
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.contact-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #0d6efd;
+}
+
+/* VERTICAL ROW */
+.contact-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 16px 0;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.contact-row:last-child {
+  border-bottom: none;
+}
+
+.icon {
+  font-size: 30px;
+  color: #0d6efd;
+}
+
+.contact-row h4 {
+  font-size: 17px;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+.contact-row p {
+  font-size: 15px;
+  color: #555;
+  margin: 2px 0;
+  line-height: 1.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 576px) {
+  .visa-title {
+    font-size: 26px;
+  }
+
+  .contact-container {
+    padding: 25px;
+  }
+
+  .contact-row {
+    gap: 12px;
+  }
+}

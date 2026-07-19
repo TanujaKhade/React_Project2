@@ -1,0 +1,218 @@
+.India-banner {
+  width: 100%;
+  height: 320px;
+  background-image: url("https://static.vecteezy.com/system/resources/previews/001/758/512/large_2x/sailboat-during-sunset-free-photo.jpeg"); /* change image path */
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  padding: 30px;
+}
+
+/* Dark overlay (optional but recommended) */
+.India-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.India-title {
+  position: relative;
+  color: #fff;
+  font-size: 64px;
+  font-weight: 800;
+  margin: 0;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .India-banner {
+    height: 220px;
+    padding: 20px;
+  }
+
+  .India-title {
+    font-size: 36px;
+  }
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+.blog-section {
+  background: #f5f5f5;
+  padding: 60px 20px;
+}
+
+.blog-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.blog-card {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.blog-img {
+  background: #e2e2e2;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.blog-img span {
+  font-size: 32px;
+  color: #9a9a9a;
+  font-weight: 600;
+}
+
+.blog-content {
+  padding: 25px;
+}
+
+.meta {
+  font-size: 12px;
+  color: #7b9aa0;
+  margin-bottom: 12px;
+}
+
+.blog-content h3 {
+  font-size: 18px;
+  line-height: 1.4;
+  margin-bottom: 15px;
+  color: #0b2c3d;
+}
+
+.desc {
+  font-size: 14px;
+  color: #7a7a7a;
+  line-height: 1.6;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .blog-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .blog-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+.destinations {
+  padding: 70px 20px;
+}
+
+.destinations-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.destinations-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.subtitle {
+  color: #ffb703;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.destinations-header h2 {
+  font-size: 34px;
+  margin: 10px 0;
+  color: #0b2c3d;
+}
+
+.destinations-header p {
+  color: #777;
+  max-width: 600px;
+  margin: auto;
+}
+
+/* GRID */
+.destinations-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* CARD */
+.destination-card {
+  position: relative;
+  height: 180px;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.destination-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Overlay */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.65), transparent);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 15px;
+  color: #fff;
+}
+
+.overlay h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.overlay span {
+  background: #1e90ff;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  width: fit-content;
+  margin-top: 6px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .destinations-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .destinations-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .destinations-grid {
+    grid-template-columns: 1fr;
+  }
+}

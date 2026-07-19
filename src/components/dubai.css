@@ -1,0 +1,55 @@
+.dubai-banner {
+  width: 100%;
+  height: 320px;
+  background-image: url("https://images.bauerhosting.com/legacy/media/5d2c/b3a0/7287/76e7/d080/a2f6/Screen%20Shot%202019-07-15%20at%206.10.43%20PM.png?ar=16%3A9&fit=crop&crop=top&auto=format&w=1440&q=80"); /* change image path */
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  padding: 30px;
+}
+
+/* Dark overlay (optional but recommended) */
+.dubai-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.dubai-title {
+  position: relative;
+  color: #fff;
+  font-size: 64px;
+  font-weight: 800;
+  margin: 0;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .dubai-banner {
+    height: 220px;
+    padding: 20px;
+  }
+
+  .dubai-title {
+    font-size: 36px;
+  }
+}
+
+/* Map */
+
+.map-container {
+  width: 100%;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Optional: make map taller on desktop */
+@media (min-width: 768px) {
+  .map-container iframe {
+    height: 350px;
+  }
+}

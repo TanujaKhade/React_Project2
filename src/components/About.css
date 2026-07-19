@@ -1,0 +1,63 @@
+.about-banner {
+  width: 100%;
+  height: 320px;
+  background-image: url("https://img.freepik.com/free-vector/tourists-travel-group-people-excursion_107791-14067.jpg?semt=ais_user_personalization&w=740&q=80"); /* change image path */
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  padding: 30px;
+}
+
+/* Dark overlay (optional but recommended) */
+.about-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.about-title {
+  position: relative;
+  color: #fff;
+  font-size: 64px;
+  font-weight: 800;
+  margin: 0;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .about-banner {
+    height: 220px;
+    padding: 20px;
+  }
+
+  .about-title {
+    font-size: 36px;
+  }
+}
+
+/* SERVICES */
+.service-card {
+  height: 160px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.service-card img {
+  width: 60px;
+  margin-bottom: 10px;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+
